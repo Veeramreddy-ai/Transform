@@ -1,0 +1,59 @@
+.btn{
+    background-color: aqua;
+}
+
+.btn:hover{
+    background-color: brown;
+    /* width: 150px;
+    height: 200px; */
+    color: azure;
+    /* transform: translate(50px, 50px); */
+    transition: all 1s linear 0s;
+    transform: scale(2.5);
+    margin-left: 30px;
+} 
+
+h1::before{
+    content: "Lord ";
+}
+
+h1::after{
+    content: " Mahadev";
+} 
+
+h2::first-letter{
+    color: rgb(0, 225, 255);
+}
+
+p::first-line{
+    background-color: rgb(86, 245, 120);
+}
+
+p::selection{
+    background-color: aqua;
+    color: rgb(165, 42, 126);
+}
+
+.image{
+    width: 70px;
+    height: 70px;
+    margin: 30px 50px;
+    transition: all 3s linear 0s;   
+    /* when we remove cursor then also it should rotate that's why we use this */
+} 
+
+.image:hover{
+    /* transform: rotate(360deg) translateX(500px);  */
+    transform: translateX(1000px) rotate(360deg) scale(3);
+    transition: all 3s linear 0s;
+}
+
+.img{
+    width: 100px;
+    height: 100px; 
+}
+
+.img:hover{
+    transform: scale(2);
+    margin-left: 50px;
+}
